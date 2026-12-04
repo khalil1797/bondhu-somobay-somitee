@@ -14,3 +14,4 @@ database/*.sqlite
 start-smart-samity.bat
 AGENTS.md
 CLAUDE.md
+vendor
